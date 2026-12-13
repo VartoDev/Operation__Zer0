@@ -25,9 +25,3 @@ Development screenshots — December 13, 2026.
 ![Altstadt — Screenshot 2](screenshots/altstadt-02.jpg)
 
 ### Nordwerk 17
-
-![Nordwerk 17 — Screenshot 1](screenshots/nordwerk-17-01.jpg)
-
-![Nordwerk 17 — Screenshot 2](screenshots/nordwerk-17-02.jpg)
-
-
